@@ -38,3 +38,7 @@ Report issues with fictional or sanitized reproduction steps. Please never inclu
 This repository is intentionally a standalone example and includes no private policy configurations, production account details, other defense systems or integration code.
 
 MIT license. See LICENSE.
+
+## Mobile debugging advisory
+
+See [Mobile debugging safety](DEBUGGING-SAFETY.md) for a defensive checklist and an independent offline warning function. This is not a phone monitor, system policy enforcer, or proof of device safety. It is intentionally separate from the HTTPS policy core.
